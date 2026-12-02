@@ -47,7 +47,7 @@ MSc Student in Mechanical Engineering (Dynamics & Mechatronics) at EESC-USP. Con
 #
 <h3 align="left">Contact:</h3>
 <p align="center">
-  <a href="https://www.linkedin.com/in/felipepereira56/" target="_blank">
+  <a href="https://www.linkedin.com/in/felipefurlaneto56/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
   </a>
   <a href="https://orcid.org/0009-0000-5402-1219" target="_blank">
